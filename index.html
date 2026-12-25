@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MUZA events Georgia</title>
+<meta name="claude:search" content="Website for MUZA, a wedding and event planner in Tbilisi, Georgia. Visitors browse wedding packages with prices, venues by region, past events, a photo gallery and testimonials, then send a request by WhatsApp or email. Plain white layout with large photographs and one typeface.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="#home" aria-label="MUZA home"><img src="img/logo.png" alt="MUZA" onerror="this.replaceWith('MUZA')"></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"></nav>
+</header>
+<main id="main" tabindex="-1">
+  <div id="view"></div>
+  <section id="request-view" class="wrap split" hidden>
+    <div>
+      <h1>Submit Request</h1>
+      <p>Tell Sophie what you have in mind. The first consultation is free, in person or online.</p>
+      <p>Prefer to talk? WhatsApp <a href="https://wa.me/995599221540">+995 599 22 15 40</a></p>
+    </div>
+    <form id="brief">
+      <label for="f-kind">What are you planning?<select id="f-kind" data-l="What are you planning?"><option>Wedding</option><option>Marriage registration</option><option>Photoshoot</option><option>Proposal</option><option>Conference</option><option>Team building</option><option>Something else</option></select></label>
+      <label for="f-name">Names<input id="f-name" data-l="Names" autocomplete="name"></label>
+      <label for="f-date">Month and year<input id="f-date" data-l="Month and year" ></label>
+      <label for="f-guests">Number of guests<input id="f-guests" data-l="Number of guests" inputmode="numeric"></label>
+      <label for="f-place">Destination<select id="f-place" data-l="Destination"><option>Not sure yet</option><option>Mountains</option><option>Valley or vineyard</option><option>Lake or waterfront</option><option>Seaside</option><option>City</option></select></label>
+      <label for="f-air">Indoors or outdoors<select id="f-air" data-l="Indoors or outdoors"><option>Not sure yet</option><option>Indoors</option><option>Outdoors</option><option>Both</option></select></label>
+      <label for="f-cer">Ceremony<select id="f-cer" data-l="Ceremony"><option>Not sure yet</option><option>Official</option><option>Religious</option><option>Symbolic</option><option>None</option></select></label>
+      <label for="f-budget">Approximate budget<input id="f-budget" data-l="Approximate budget" inputmode="numeric"></label>
+      <fieldset class="full" data-l="For the party"><legend>For the party</legend><label for="c-rec0"><input type="checkbox" id="c-rec0" value="Seated dinner">Seated dinner</label><label for="c-rec1"><input type="checkbox" id="c-rec1" value="Buffet dinner">Buffet dinner</label><label for="c-rec2"><input type="checkbox" id="c-rec2" value="Tamada">Tamada</label><label for="c-rec3"><input type="checkbox" id="c-rec3" value="DJ">DJ</label><label for="c-rec4"><input type="checkbox" id="c-rec4" value="Live band">Live band</label><label for="c-rec5"><input type="checkbox" id="c-rec5" value="Georgian dance show">Georgian dance show</label><label for="c-rec6"><input type="checkbox" id="c-rec6" value="Wedding cake">Wedding cake</label><label for="c-rec7"><input type="checkbox" id="c-rec7" value="Fireworks">Fireworks</label></fieldset>
+      <fieldset class="full" data-l="Additional services"><legend>Additional services</legend><label for="c-add0"><input type="checkbox" id="c-add0" value="Photographer">Photographer</label><label for="c-add1"><input type="checkbox" id="c-add1" value="Videographer">Videographer</label><label for="c-add2"><input type="checkbox" id="c-add2" value="Hair and makeup">Hair and makeup</label><label for="c-add3"><input type="checkbox" id="c-add3" value="Wedding decor">Wedding decor</label><label for="c-add4"><input type="checkbox" id="c-add4" value="Bridal car">Bridal car</label><label for="c-add5"><input type="checkbox" id="c-add5" value="Guest transport">Guest transport</label></fieldset>
+      <label class="full" for="f-note">Tell us more<textarea id="f-note" data-l="More" rows="3"></textarea></label>
+      <p class="full acts"><a class="btn" id="send-wa" href="https://wa.me/995599221540">Send on WhatsApp</a><a class="more" id="send-mail" href="mailto:events@muza.ge">Send by email</a></p>
+      <p class="full note">Either button opens your own app with the message filled in. Nothing is sent until you press send there.</p>
+    </form>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <p class="big"><a href="#request">Submit Request</a></p>
+    <p>44 Al. Kazbegi Avenue, Tbilisi<br><a href="tel:+995599221540">+995 599 22 15 40</a><br><a href="mailto:events@muza.ge">events@muza.ge</a></p>
+    <p><a href="https://www.instagram.com/muza_event_planning">Instagram</a><br><a href="https://www.facebook.com/muzaeventplanning">Facebook</a><br><a href="https://www.youtube.com/@muzaeventplanning7702">YouTube</a></p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
